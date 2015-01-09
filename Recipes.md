@@ -1,6 +1,6 @@
 Examples of how data can be manipulated using the biobambam tools.
 
-* [[Downsampling mapped data|Recipes#Downsampling mapped data]]
+* [[Downsampling mapped data|Recipes#downsampling-mapped-data]]
 
 ## Downsampling mapped data
 
